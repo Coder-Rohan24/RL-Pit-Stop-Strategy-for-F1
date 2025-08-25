@@ -1,4 +1,6 @@
 # 🏎️ F1 Pit Stop Strategy Simulator
+By Anirban Halder
+
 [**Launch Simulator**](https://pit-stop-sim.streamlit.app/)
 
 An advanced, interactive Formula 1 pit stop strategy simulator that uses **Reinforcement Learning** and **Machine Learning** to optimize race strategies. This project demonstrates how AI agents can learn optimal pit stop timing and tire compound selection through dynamic race simulations.
@@ -83,7 +85,7 @@ The project combines **Q-Learning** and **Proximal Policy Optimization (PPO)** a
 ### Quick Setup
 1. **Clone the Repository**
 ```bash
-git clone https://github.com/rembertdesigns/pit-stop-simulator.git
+git clone https://github.com/anirbanhalder/pit-stop-simulator.git
 cd pit-stop-simulator
 ```
 2. **Create Virtual Environment** (Recommended)
@@ -122,7 +124,7 @@ This trains agents for all team/profile combinations and saves them to `saved_ag
 
 4. **Train PPO Agent**
 ```bash
-python train_ppo.py
+python ppo_train.py
 ```
 This creates `models/ppo_pit_stop.zip` for advanced RL strategies.
 
@@ -240,34 +242,30 @@ Set `Track: Custom` in the sidebar to define:
 
 ---
 
-## 🔗 Model Repository
-All trained models are hosted on [Hugging Face Hub: **Richard1224/pit-stop-simulator-models**](https://huggingface.co/Richard1224/pit-stop-simulator-models)  
-
-The application automatically downloads required models on first startup.
-
----
-
 ## 📄 License
 This project is licensed under the **MIT License** — see the LICENSE file for details.
 
 ---
 
-## 🙌 Contributing
-Contributions are welcome!  
-Key areas for improvement:
-- New track configurations and realistic data  
-- Enhanced AI agent architectures  
-- Additional race event types (VSC variations, red flags)  
-- Performance optimizations for large-scale simulations  
+## 🙌 About Me
+I'm Anirban Halder, a data scientist and machine learning engineer with a passion for motorsport analytics and AI applications. This project combines my technical expertise in reinforcement learning with my love for Formula 1 strategy.
+
+Key areas I'm interested in expanding:
+- New track configurations based on real telemetry data
+- Enhanced AI agent architectures for more nuanced decision-making
+- Additional race event types simulation (red flags, local yellows)
+- Performance optimizations for large-scale strategic analysis
+
+Feel free to reach out for collaboration or questions about this project!
 
 ---
 
 ## 🏆 Acknowledgments
-Built with love for Formula 1 and powered by:
+Built with my passion for Formula 1 and powered by:
 - **Streamlit** — Making data apps accessible  
 - **Stable Baselines3** — State-of-the-art RL implementations  
 - **Gymnasium** — Modern RL environment framework  
 - **Plotly** — Beautiful interactive visualizations  
 - **Scikit-learn** — Reliable machine learning tools
 
-Inspired by the strategic complexity and split-second decisions that make Formula 1 the pinnacle of motorsport. 🏁
+Inspired by the strategic complexity and split-second decisions that make Formula 1 the pinnacle of motorsport.
